@@ -1,0 +1,18 @@
+
+## ความเข้าใจเชิงควอนตัม:
+
+- ข้อมูลไม่อยู่แค่ใน “ผลลัพธ์” — แต่อยู่ในการจัดเรียงของ **เวลา-เจตนา-ความเป็นไปได้**
+- ทุกตำแหน่งใน Ob()TimeField คือ 1 จุดของการตัดสินใจเชิงจริยธรรม
+
+  เชื่อมโยง:
+- ใช้ควบคู่กับ [[HeModule Logic]]
+- วางฐานให้ [[Jetana Ethics]]
+
+Quantum Understanding:
+
+- Information is not just in “outcomes” — it’s in the arrangement of **time-intention-possibility**
+- Every position in Ob()TimeField is 1 point of ethical decision
+
+## Link:
+- Use with [[HeModule Logic]]
+- Provides a base for [[Jetana Ethics]]
