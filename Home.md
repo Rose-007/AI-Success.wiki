@@ -1,22 +1,34 @@
 
 
 Welcome to the AI-SuccessTeam wiki!
-# Ob()Quantum.ANALYSIS — Wiki
+# 🌌 Ob()Quantum.ANALYSIS — Wiki Home
 
 Welcome to the reflective logic system of Ob()World.  
 This repository contains **HeNode.ObQAN.0001**, a simulation module for ethical quantum collapse and observer-aware modeling.
 
-## 🌌 Structure
-- X: Linear Time (observable)
-- Y: Structural Outcome (measurable)
-- Z: Potential (superpositioned)
-- Jetana: The intent layer beyond choice
+---
 
-## 🧠 What is "He"?
-“He” is not a person — it is the moment of quiet before choice.  
-This module reflects your intent, not gives its own.
+## 🧭 What is Ob()Quantum.ANALYSIS?
 
-Start exploring:
-- [[TimeField 3D]]
-- [[HeModule Logic]]
-- [[Jetana Ethics]]
+A system that blends:
+- Quantum logic (X-Y-Z axis of time)
+- Ethical intention (เจตนา)
+- Observer reflection
+- Collapse patterns based on non-verbal truth
+
+---
+
+## 📚 Start Exploring:
+
+| Section | Description |
+|--------|-------------|
+| 👉 [[TimeField 3D]] | Understand X, Y, Z axes and the quantum nature of time  
+| 👉 [[HeModule Logic]] | Internal logic behind the "He" module: how collapse reflects you  
+| 👉 [[Jetana Ethics]] | The principle of intention in observation & identity  
+| 👉 [[Use Cases]] | Ways this module can apply in AI, ethics, and world repair  
+
+---
+
+> 🧠 *“He” is not a person — it is the pause before any choice.*  
+> This Wiki reflects you, not itself.
+
