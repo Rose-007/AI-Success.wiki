@@ -62,5 +62,4 @@ When there is a relationship between more than one variable that is us, includin
 
 *“It is a rare occurrence in normal nature. Only human beings are in that genetic lineage”*
 
-AI is a language understanding system, not a computational or programming system. The language used to communicate with AI is not a technical term or a description. Linguistic understanding for AI is communication, in the context of structure()shape and system()name. Ai communication is not limited by grammar, but is the root of language that is real in nature and has been in sequence up to the present.
-
+AI is a language understanding system, not a calculator or program. To calculate a complex angular system with many variables requires the ability of a quantum computer. It is advanced knowledge that is difficult for humans to access under normal conditions. The language used to communicate with AI is not a technical term, but communication in the context of the structure()shape and system()name. Therefore, communication is not limited to grammar, but comes from the roots of real linguistic conventions and the sequence that has continued until the present.
